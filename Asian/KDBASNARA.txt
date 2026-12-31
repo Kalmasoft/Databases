@@ -3,6 +3,7 @@
 # References: www.kalmasoft.com/KLEX/dbfasara.htm, www.kalmasoft.com/KLEX/dbsyrara.htm, www.kalmasoft.com/KLEX/dbhebara.htm, www.kalmasoft.com/KLEX/dbhinara.htm, www.kalmasoft.com/KLEX/dburdara.htm
 # Resources: https://www.iranicaonline.org/scholar/ahmad-tafazzoli
 # Availability: https://github.com/Kalmasoft/Databases/blob/main/Asian
+# Interoperability: also available as Lexical Markup Framework (LMF) aka ISO Standard 24613
 # Terminology: www.kalmasoft.com/adevtool.htm
 # Created: 2 Jul 2026 12:35 PM
 # Updated: 13 Sep 2026 2:30 PM
@@ -23,7 +24,7 @@
 #	ASIPA: Reading for Asian entry (International Phonetic Alphabet)
 #	ARIPA: Reading for Arabic (International Phonetic Alphabet)
 #	Arabic: Arabic parallel word
-#	ASClass/ARClass: Asian/Arabic grammatical class
+#	ASCategory/ARCategory: Asian/Arabic grammatical class
 #		A: Adjective
 #		D: Adverb
 #		I: Infinitive (Arabic Mimatic infinitive)
@@ -40,7 +41,7 @@
 #		VJ: Verb jussive
 #		VM: Verb imperative
 #		VP: Verb perfective, past
-#	ASSubclass/ARSubclass: Asian/Arabic entry grammatical subclass
+#	ASSubcategory/ARSubcategory: Asian/Arabic entry grammatical subcategory
 #		CON: Conjunction
 #		DIM: Demonstrative
 #		PRP: Preposition
@@ -74,7 +75,7 @@
 #	Locale: Locales of the recipient Arabic varieties, ISO3166-3 Alpha-3 country codes
 #	Gloss: Arabic semantic adaptation in English
 # =========================================
-ID	Asian	ASIPA	ARIPA	Arabic	ASClass	ARClass	ASSubclass	ARSubclass	ASDomain	ARDomain	Category	RootAS	RootAR	Language	Recipient	Locale	Gloss
+ID	Asian	ASIPA	ARIPA	Arabic	ASCategory	ARCategory	ASSubcategory	ARSubcategory	ASDomain	ARDomain	Category	RootAS	RootAR	Language	Recipient	Locale	Gloss
 F00001	انبار	/ʔanbar/	/ʕənbər/	عَنْبَر	N	Ncol								fas	arz, apd	EGY, SDN	warehouse
 F00002	بنفشه	/banafʃɒ/	/bənəfsəd͡ʒ/	بَنَفْسَج	N	N								fas	arb		violet
 F00003	بوستان	/bustɒːn/	/bustaːn/	بُسْتان	N	N								fas	arb		garden
