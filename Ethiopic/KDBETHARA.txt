@@ -27,7 +27,7 @@
 #	ETIPA: Reading for Ethiopic entry (International Phonetic Alphabet)
 #	ARIPA: Reading for Arabic (International Phonetic Alphabet)
 #	Arabic: Arabic parallel word
-#	ETClass/ARClass: Ethiopic/Arabic grammatical class
+#	ETCategory/ARCategory: Ethiopic/Arabic grammatical class
 #		A: Adjective
 #		D: Adverb
 #		I: Infinitive (Amharic infinitive, Arabic Mimatic infinitive)
@@ -45,7 +45,7 @@
 #		VJ: Verb jussive
 #		VM: Verb imperative
 #		VP: Verb perfective, past
-#	ETSubclass/ARSubclass: Ethiopic/Arabic entry grammatical subclass
+#	ETSubcategory/ARSubcategory: Ethiopic/Arabic entry grammatical subcategory
 #		CON: Conjunction
 #		PRP: Preposition
 #		SNG: Singular
@@ -78,7 +78,7 @@
 #	Locale: Locales of the recipient Arabic varieties, ISO3166-3 Alpha-3 country codes
 #	Gloss: Arabic semantic adaptation in English
 # =========================================
-ID	Ethiopic	ETIPA	ARIPA	Arabic	ETClass	ARClass	ETSubclass	ARSubclass	ETDomain	ARDomain	Category	RootET	RootAR	Language	Recipient	Locale	Gloss
+ID	Ethiopic	ETIPA	ARIPA	Arabic	ETCategory	ARCategory	ETSubcategory	ARSubcategory	ETDomain	ARDomain	Category	RootET	RootAR	Language	Recipient	Locale	Gloss
 H00001	አሣር	/ʔɛsaːr/	/isˤr/	إصْر	N	N				RLGN			إصر	amh	arb		test suffering, ordeal
 H00002	ማደብ	/maːdɛb/	/maʔdab/	مَأدَب	G	G						ሀደበ	أدب	amh	arb		behave well
 H00003	ማደብ	/maːdɛb/	/maʔdab/	مَأْدَب	I							ሀደበ	أدب	amh	arb		behave well
